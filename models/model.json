@@ -1,0 +1,24 @@
+{
+  "selected_candidate": "linear_full",
+  "train_and_validation_rows": 13243,
+  "target": "future_spend_30d",
+  "first_valid_forecast_date": "2011-09-27",
+  "prediction_floor": 0,
+  "features": [
+    "recency_days",
+    "orders_30d",
+    "spend_30d",
+    "orders_prior_60d",
+    "spend_prior_60d",
+    "average_order_90d"
+  ],
+  "intercept": 24.82394462449136,
+  "weights": [
+    1.316179974265485,
+    41.07158384613933,
+    0.2827641458170942,
+    -20.88903957847021,
+    0.41925053719016736,
+    -0.3992084496147968
+  ]
+}
